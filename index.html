@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURUM MOTORS — Rent &amp; Buy</title>
+    <meta name="description" content="AURUM MOTORS — a cinematic automotive house for rental and acquisition. Cairo, since 2011." />
+    <meta name="theme-color" content="#08080a" />
+    <link rel="preload" href="/fonts/instrument-serif-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      try {
+        var t = localStorage.getItem('aurum.theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+        var l = localStorage.getItem('aurum.lang')
+        if (l === 'ar' || l === 'en') {
+          document.documentElement.lang = l
+          document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr'
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
